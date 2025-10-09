@@ -1,8 +1,34 @@
 html{
     background-color:rgb(60, 137, 44);
     font-size: 1.4rem;
+    background-image: url(https://konstlagret.se/wp-content/uploads/2025/01/Wet-Day-200x100cm-painting-wall.png);
+    /* background-repeat: no-repeat;
+    background-size: cover; */
+
+
 } 
-/* <h1 style="color: teal; margin-bottom: .5rem"> James bond 007 Museum </h1> / Exhi */
+#text1{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 2.3rem;
+    color: rgb(118, 231, 13);
+}
+#t1{
+    text-align: center;
+}
 
 
+.Art{
+    background-color: chocolate; 
+}
 
+.list1 li a{
+    list-style: none;
+}
+
+h1{
+    color: limegreen;
+}
+
+p {
+    color: rgb(0, 255, 255);
+}
